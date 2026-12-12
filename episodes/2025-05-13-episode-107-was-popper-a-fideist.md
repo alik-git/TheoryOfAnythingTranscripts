@@ -8,7 +8,7 @@ permalink: /episodes/107/
 
 # Episode 107: Was Popper a Fideist?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-107-Was-Popper-a-Fideist-e32bgd7) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-107-was-popper-a-fideist/id1503194218?i=1000708312259&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-107-Was-Popper-a-Fideist-e32bgd7) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-107-was-popper-a-fideist/id1503194218?i=1000708312259&uo=4) / [YouTube](https://www.youtube.com/watch?v=GwgY0J1vUz8)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

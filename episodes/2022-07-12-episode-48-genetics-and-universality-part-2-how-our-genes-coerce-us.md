@@ -8,7 +8,7 @@ permalink: /episodes/48/
 
 # Episode 48: Genetics and Universality (part 2): How Our Genes Coerce Us
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-48-Genetics-and-Universality-part-2-How-Our-Genes-Coerce-Us-e1ihpbl) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-48-genetics-and-universality-part-2-how-our/id1503194218?i=1000569604935&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-48-Genetics-and-Universality-part-2-How-Our-Genes-Coerce-Us-e1ihpbl) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-48-genetics-and-universality-part-2-how-our/id1503194218?i=1000569604935&uo=4) / [YouTube](https://www.youtube.com/watch?v=ivnsRmG5dO8)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

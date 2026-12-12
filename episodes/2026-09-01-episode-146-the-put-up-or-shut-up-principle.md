@@ -8,7 +8,7 @@ permalink: /episodes/146/
 
 # Episode 146: The Put Up or Shut Up Principle
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-146-the-put-up-or-shut-up-principle/id1503194218?i=1000787171964&uo=4)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-146-the-put-up-or-shut-up-principle/id1503194218?i=1000787171964&uo=4) / [YouTube](https://www.youtube.com/watch?v=UyNdqzF9Ryo)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

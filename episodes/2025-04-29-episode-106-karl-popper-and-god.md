@@ -8,7 +8,7 @@ permalink: /episodes/106/
 
 # Episode 106: Karl Popper and God
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-106-Karl-Popper-and-God-e30s83a) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-106-karl-popper-and-god/id1503194218?i=1000705396172&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-106-Karl-Popper-and-God-e30s83a) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-106-karl-popper-and-god/id1503194218?i=1000705396172&uo=4) / [YouTube](https://www.youtube.com/watch?v=MHzhsORnv64)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

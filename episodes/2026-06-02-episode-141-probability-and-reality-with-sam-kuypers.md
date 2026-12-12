@@ -8,7 +8,7 @@ permalink: /episodes/141/
 
 # Episode 141: Probability and Reality (with Sam Kuypers)
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-141-probability-and-reality-with-sam-kuypers/id1503194218?i=1000770759566&uo=4)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-141-probability-and-reality-with-sam-kuypers/id1503194218?i=1000770759566&uo=4) / [YouTube](https://www.youtube.com/watch?v=xftgFfQosys)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

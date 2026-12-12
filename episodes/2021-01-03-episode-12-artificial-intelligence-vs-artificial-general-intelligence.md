@@ -8,7 +8,7 @@ permalink: /episodes/12/
 
 # Episode 12: Artificial Intelligence vs Artificial General Intelligence
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-12-Artificial-Intelligence-vs-Artificial-General-Intelligence-enouje) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-12-artificial-intelligence-vs-artificial-general/id1503194218?i=1000504185296&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-12-Artificial-Intelligence-vs-Artificial-General-Intelligence-enouje) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-12-artificial-intelligence-vs-artificial-general/id1503194218?i=1000504185296&uo=4) / [YouTube](https://www.youtube.com/watch?v=YZOKt19Hvss)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

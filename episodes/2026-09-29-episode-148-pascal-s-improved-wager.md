@@ -8,7 +8,7 @@ permalink: /episodes/148/
 
 # Episode 148: Pascal's Improved Wager
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-148-pascals-improved-wager/id1503194218?i=1000792187918)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-148-pascals-improved-wager/id1503194218?i=1000792187918) / [YouTube](https://www.youtube.com/watch?v=lMY4bLy1sz4)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

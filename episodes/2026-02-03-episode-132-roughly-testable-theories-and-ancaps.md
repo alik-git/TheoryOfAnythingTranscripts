@@ -8,7 +8,7 @@ permalink: /episodes/132/
 
 # Episode 132: Roughly Testable Theories (and Ancaps)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-132-Roughly-Testable-Theories-and-Ancaps-e3e3ved) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-132-roughly-testable-theories-and-ancaps/id1503194218?i=1000747857205&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-132-Roughly-Testable-Theories-and-Ancaps-e3e3ved) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-132-roughly-testable-theories-and-ancaps/id1503194218?i=1000747857205&uo=4) / [YouTube](https://www.youtube.com/watch?v=iH3bKWIJgo4)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/149/
 
 # Episode 149: CritRats vs Bayesians Pt 1 : 4 Kinds of Bayes
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-149-critrats-vs-bayesians-pt-1-4-kinds-of-bayes/id1503194218?i=1000793432543)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-149-critrats-vs-bayesians-pt-1-4-kinds-of-bayes/id1503194218?i=1000793432543) / [YouTube](https://www.youtube.com/watch?v=1VnVf3d4eMc)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

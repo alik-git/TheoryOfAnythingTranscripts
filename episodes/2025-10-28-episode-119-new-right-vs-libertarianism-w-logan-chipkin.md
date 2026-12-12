@@ -8,7 +8,7 @@ permalink: /episodes/119/
 
 # Episode 119: New Right vs Libertarianism w/Logan Chipkin
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-119-New-Right-vs-Libertarianism-wLogan-Chipkin-e3a1d0j) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-119-new-right-vs-libertarianism-w-logan-chipkin/id1503194218?i=1000733860022&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-119-New-Right-vs-Libertarianism-wLogan-Chipkin-e3a1d0j) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-119-new-right-vs-libertarianism-w-logan-chipkin/id1503194218?i=1000733860022&uo=4) / [YouTube](https://www.youtube.com/watch?v=yVeCpRTjLSE)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

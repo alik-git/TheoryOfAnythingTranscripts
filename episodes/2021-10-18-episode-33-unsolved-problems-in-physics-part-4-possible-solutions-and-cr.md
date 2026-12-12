@@ -8,7 +8,7 @@ permalink: /episodes/33/
 
 # Episode 33: Unsolved Problems in Physics Part 4 - Possible Solutions and Criticisms
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-33-Unsolved-Problems-in-Physics-Part-4---Possible-Solutions-and-Criticisms-e16ag4r) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-33-unsolved-problems-in-physics-part-4-possible/id1503194218?i=1000538900889&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-33-Unsolved-Problems-in-Physics-Part-4---Possible-Solutions-and-Criticisms-e16ag4r) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-33-unsolved-problems-in-physics-part-4-possible/id1503194218?i=1000538900889&uo=4) / [YouTube](https://www.youtube.com/watch?v=BGfqcAtTNZE)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

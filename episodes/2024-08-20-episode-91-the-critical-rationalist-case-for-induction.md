@@ -8,7 +8,7 @@ permalink: /episodes/91/
 
 # Episode 91: The Critical Rationalist Case For Induction!?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-91-The-Critical-Rationalist-Case-For-Induction-e2lvujm) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-91-the-critical-rationalist-case-for-induction/id1503194218?i=1000665993411&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-91-The-Critical-Rationalist-Case-For-Induction-e2lvujm) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-91-the-critical-rationalist-case-for-induction/id1503194218?i=1000665993411&uo=4) / [YouTube](https://www.youtube.com/watch?v=1sZ-Apu8KUs)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/90/
 
 # Episode 90: Bayesianism for Critical Rationalists!?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-90-Bayesianism-for-Critical-Rationalists-e2lvt4p) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-90-bayesianism-for-critical-rationalists/id1503194218?i=1000663790764&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-90-Bayesianism-for-Critical-Rationalists-e2lvt4p) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-90-bayesianism-for-critical-rationalists/id1503194218?i=1000663790764&uo=4) / [YouTube](https://www.youtube.com/watch?v=xl-eC_x0I18)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/75/
 
 # Episode 75: Deutsch's Theory of Knowledge: The Walking Robot
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-75-Deutschs-Theory-of-Knowledge-The-Walking-Robot-e2dkoh4) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-75-deutschs-theory-of-knowledge-the-walking-robot/id1503194218?i=1000643346327&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-75-Deutschs-Theory-of-Knowledge-The-Walking-Robot-e2dkoh4) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-75-deutschs-theory-of-knowledge-the-walking-robot/id1503194218?i=1000643346327&uo=4) / [YouTube](https://www.youtube.com/watch?v=bvui5pZYkp0)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

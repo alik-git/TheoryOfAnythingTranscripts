@@ -8,7 +8,7 @@ permalink: /episodes/129/
 
 # Episode 129: Is Probability Real?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-129-Is-Probability-Real-e3cvt5q) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-129-is-probability-real/id1503194218?i=1000744981679&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-129-Is-Probability-Real-e3cvt5q) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-129-is-probability-real/id1503194218?i=1000744981679&uo=4) / [YouTube](https://www.youtube.com/watch?v=DcCPeuj7m1o)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

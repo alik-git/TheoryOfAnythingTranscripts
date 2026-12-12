@@ -8,7 +8,7 @@ permalink: /episodes/41/
 
 # Episode 41: The Problems of Refutation & Popper Without Refutation (part 1)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-41-The-Problems-of-Refutation--Popper-Without-Refutation-part-1-e1fla8h) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-41-the-problems-of-refutation-popper/id1503194218?i=1000553854142&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-41-The-Problems-of-Refutation--Popper-Without-Refutation-part-1-e1fla8h) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-41-the-problems-of-refutation-popper/id1503194218?i=1000553854142&uo=4) / [YouTube](https://www.youtube.com/watch?v=L1vSBJAogFo)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/54/
 
 # Episode 54: Computational and Explanatory Universality (IQ part 2)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-54-Computational-and-Explanatory-Universality-IQ-part-2-e209tml) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-54-computational-and-explanatory-universality/id1503194218?i=1000603900625&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-54-Computational-and-Explanatory-Universality-IQ-part-2-e209tml) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-54-computational-and-explanatory-universality/id1503194218?i=1000603900625&uo=4) / [YouTube](https://www.youtube.com/watch?v=kEjLbKp_prw)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

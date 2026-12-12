@@ -8,7 +8,7 @@ permalink: /episodes/145/
 
 # Episode 145: Pascal’s Wager and Probability Theory
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-145-pascals-wager-and-probability-theory/id1503194218?i=1000784097652&uo=4)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-145-pascals-wager-and-probability-theory/id1503194218?i=1000784097652&uo=4) / [YouTube](https://www.youtube.com/watch?v=gDfk8Gl9DQs)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

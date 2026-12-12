@@ -8,7 +8,7 @@ permalink: /episodes/78/
 
 # Episode 78: Are Animal Memes Knowledge In the Genes?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-78-Are-Animal-Memes-Knowledge-In-the-Genes-e2dt61k) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-78-are-animal-memes-knowledge-in-the-genes/id1503194218?i=1000645840381&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-78-Are-Animal-Memes-Knowledge-In-the-Genes-e2dt61k) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-78-are-animal-memes-knowledge-in-the-genes/id1503194218?i=1000645840381&uo=4) / [YouTube](https://www.youtube.com/watch?v=FG31-2CFNVw)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/73/
 
 # Episode 73: Argue Me Everything
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-73-Argue-Me-Everything-e2avjjq) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-73-argue-me-everything/id1503194218?i=1000640217760&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-73-Argue-Me-Everything-e2avjjq) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-73-argue-me-everything/id1503194218?i=1000640217760&uo=4) / [YouTube](https://www.youtube.com/watch?v=AASMAR7Uoqg)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

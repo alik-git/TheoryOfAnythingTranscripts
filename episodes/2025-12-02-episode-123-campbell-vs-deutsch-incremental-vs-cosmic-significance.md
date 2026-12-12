@@ -8,7 +8,7 @@ permalink: /episodes/123/
 
 # Episode 123: Campbell vs Deutsch: Incremental vs Cosmic Significance
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-123-Campbell-vs-Deutsch-Incremental-vs-Cosmic-Significance-e3a8ql9) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-123-campbell-vs-deutsch-incremental-vs-cosmic/id1503194218?i=1000739278071&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-123-Campbell-vs-Deutsch-Incremental-vs-Cosmic-Significance-e3a8ql9) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-123-campbell-vs-deutsch-incremental-vs-cosmic/id1503194218?i=1000739278071&uo=4) / [YouTube](https://www.youtube.com/watch?v=CoKRqv6Y-Us)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

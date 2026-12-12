@@ -8,7 +8,7 @@ permalink: /episodes/39/
 
 # Episode 39: Byrne's Methodology for Discovering Animal Insight (part 3)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-39-Byrnes-Methodology-for-Discovering-Animal-Insight-part-3-e1biprg) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-39-byrnes-methodology-for-discovering-animal/id1503194218?i=1000548789848&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-39-Byrnes-Methodology-for-Discovering-Animal-Insight-part-3-e1biprg) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-39-byrnes-methodology-for-discovering-animal/id1503194218?i=1000548789848&uo=4) / [YouTube](https://www.youtube.com/watch?v=rz7bJa0DCXk)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/26/
 
 # Episode 26: Is Universal Darwinism the Sole Source of Knowledge Creation?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-26-Is-Universal-Darwinism-the-Sole-Source-of-Knowledge-Creation-e11sn3k) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-26-is-universal-darwinism-the-sole-source/id1503194218?i=1000528580221&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-26-Is-Universal-Darwinism-the-Sole-Source-of-Knowledge-Creation-e11sn3k) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-26-is-universal-darwinism-the-sole-source/id1503194218?i=1000528580221&uo=4) / [YouTube](https://www.youtube.com/watch?v=4NSo6ccxXEM)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

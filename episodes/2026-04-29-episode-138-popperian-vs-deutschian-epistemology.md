@@ -8,7 +8,7 @@ permalink: /episodes/138/
 
 # Episode 138: "Popperian" vs "Deutschian" Epistemology
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-138-popperian-vs-deutschian-epistemology/id1503194218?i=1000764383333&uo=4)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-138-popperian-vs-deutschian-epistemology/id1503194218?i=1000764383333&uo=4) / [YouTube](https://www.youtube.com/watch?v=c0RLdVh5ZvI)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

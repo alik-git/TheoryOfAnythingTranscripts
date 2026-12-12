@@ -8,7 +8,7 @@ permalink: /episodes/47/
 
 # Episode 47: Genetics and Universality (part 1): How Our Genes Influence Us
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-47-Genetics-and-Universality-part-1-How-Our-Genes-Influence-Us-e1igo8j) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-47-genetics-and-universality-part-1-how-our/id1503194218?i=1000567805695&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-47-Genetics-and-Universality-part-1-How-Our-Genes-Influence-Us-e1igo8j) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-47-genetics-and-universality-part-1-how-our/id1503194218?i=1000567805695&uo=4) / [YouTube](https://www.youtube.com/watch?v=EVItHOhwRFA)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

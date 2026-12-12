@@ -8,7 +8,7 @@ permalink: /episodes/40/
 
 # Episode 40: Byrne vs Deutsch on Animal Intelligence
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-40-Byrne-vs-Deutsch-on-Animal-Intelligence-e1cg4db) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-40-byrne-vs-deutsch-on-animal-intelligence/id1503194218?i=1000551008094&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-40-Byrne-vs-Deutsch-on-Animal-Intelligence-e1cg4db) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-40-byrne-vs-deutsch-on-animal-intelligence/id1503194218?i=1000551008094&uo=4) / [YouTube](https://www.youtube.com/watch?v=o0rQHNFKLDM)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

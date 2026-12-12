@@ -8,7 +8,7 @@ permalink: /episodes/85/
 
 # Episode 85: Critical Rationalism and Douglas Hofstadter (Part 1)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-85-Critical-Rationalism-and-Douglas-Hofstadter-Part-1-e2id5v5) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-85-critical-rationalism-and-douglas/id1503194218?i=1000655543040&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-85-Critical-Rationalism-and-Douglas-Hofstadter-Part-1-e2id5v5) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-85-critical-rationalism-and-douglas/id1503194218?i=1000655543040&uo=4) / [YouTube](https://www.youtube.com/watch?v=3np5ok6cLEE)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

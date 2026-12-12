@@ -8,7 +8,7 @@ permalink: /episodes/139/
 
 # Episode 139: The Rational Doomers
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-139-the-rational-doomers/id1503194218?i=1000766946700&uo=4)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-139-the-rational-doomers/id1503194218?i=1000766946700&uo=4) / [YouTube](https://www.youtube.com/watch?v=J-rg_G1rSPg)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

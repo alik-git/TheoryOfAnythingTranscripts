@@ -8,7 +8,7 @@ permalink: /episodes/35/
 
 # Episode 35: Physics and Relationalism: An Interview with Julian Barbour
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-35-Physics-and-Relationalism-An-Interview-with-Julian-Barbour-e1a96u8) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-35-physics-and-relationalism-an-interview/id1503194218?i=1000541925465&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-35-Physics-and-Relationalism-An-Interview-with-Julian-Barbour-e1a96u8) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-35-physics-and-relationalism-an-interview/id1503194218?i=1000541925465&uo=4) / [YouTube](https://www.youtube.com/watch?v=NXxsNKoZ54E)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

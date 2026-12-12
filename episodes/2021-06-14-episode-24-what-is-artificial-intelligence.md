@@ -8,7 +8,7 @@ permalink: /episodes/24/
 
 # Episode 24: What is Artificial Intelligence?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-24-What-is-Artificial-Intelligence-e10a2p1) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-24-what-is-artificial-intelligence/id1503194218?i=1000525402095&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-24-What-is-Artificial-Intelligence-e10a2p1) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-24-what-is-artificial-intelligence/id1503194218?i=1000525402095&uo=4) / [YouTube](https://www.youtube.com/watch?v=Btu5CTWvOBg)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

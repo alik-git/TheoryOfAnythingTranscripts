@@ -8,7 +8,7 @@ permalink: /episodes/128/
 
 # Episode 128: Induction’s Immunizing Strategy
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-128-Inductions-Immunizing-Strategy-e3c67ar) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-128-inductions-immunizing-strategy/id1503194218?i=1000743964401&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-128-Inductions-Immunizing-Strategy-e3c67ar) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-128-inductions-immunizing-strategy/id1503194218?i=1000743964401&uo=4) / [YouTube](https://www.youtube.com/watch?v=fTo03esay0s)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

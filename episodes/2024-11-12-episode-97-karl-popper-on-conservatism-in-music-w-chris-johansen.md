@@ -8,7 +8,7 @@ permalink: /episodes/97/
 
 # Episode 97: Karl Popper On Conservatism in Music (w/Chris Johansen)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-97-Karl-Popper-On-Conservatism-in-Music-wChris-Johansen-e2qqfb4) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-97-karl-popper-on-conservatism-in-music-w-chris/id1503194218?i=1000676645066&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-97-Karl-Popper-On-Conservatism-in-Music-wChris-Johansen-e2qqfb4) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-97-karl-popper-on-conservatism-in-music-w-chris/id1503194218?i=1000676645066&uo=4) / [YouTube](https://www.youtube.com/watch?v=LL8_BkLfh7Q)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

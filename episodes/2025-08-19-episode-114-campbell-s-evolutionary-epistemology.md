@@ -8,7 +8,7 @@ permalink: /episodes/114/
 
 # Episode 114: Campbell's Evolutionary Epistemology
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-114-Campbells-Evolutionary-Epistemology-e36t6hm) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-114-campbells-evolutionary-epistemology/id1503194218?i=1000722647152&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-114-Campbells-Evolutionary-Epistemology-e36t6hm) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-114-campbells-evolutionary-epistemology/id1503194218?i=1000722647152&uo=4) / [YouTube](https://www.youtube.com/watch?v=hdI4Y_uw0Zo)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

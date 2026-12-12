@@ -8,7 +8,7 @@ permalink: /episodes/109/
 
 # Episode 109: Genes, Emergence, and Platonism (round table with Sadia and Ivan)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-109-Genes--Emergence--and-Platonism-round-table-with-Sadia-and-Ivan-e3391oq) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-109-genes-emergence-and-platonism-round-table/id1503194218?i=1000712258498&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-109-Genes--Emergence--and-Platonism-round-table-with-Sadia-and-Ivan-e3391oq) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-109-genes-emergence-and-platonism-round-table/id1503194218?i=1000712258498&uo=4) / [YouTube](https://www.youtube.com/watch?v=dpqQr7jebxI)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/72/
 
 # Episode 72: Moral Progress and Tolerance for Intolerance
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-72-Moral-Progress-and-Tolerance-for-Intolerance-e2avjch) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-72-moral-progress-and-tolerance-for-intolerance/id1503194218?i=1000638914228&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-72-Moral-Progress-and-Tolerance-for-Intolerance-e2avjch) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-72-moral-progress-and-tolerance-for-intolerance/id1503194218?i=1000638914228&uo=4) / [YouTube](https://www.youtube.com/watch?v=qc-wv2WRHXY)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

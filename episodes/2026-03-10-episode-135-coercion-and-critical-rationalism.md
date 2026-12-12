@@ -8,7 +8,7 @@ permalink: /episodes/135/
 
 # Episode 135: Coercion and Critical Rationalism
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-135-coercion-and-critical-rationalism/id1503194218?i=1000754450777&uo=4)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-135-coercion-and-critical-rationalism/id1503194218?i=1000754450777&uo=4) / [YouTube](https://www.youtube.com/watch?v=NWyp0EFTL_U)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/34/
 
 # Episode 34: Alpha Go and Creativity
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-34-Alpha-Go-and-Creativity-e16tnnb) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-34-alpha-go-and-creativity/id1503194218?i=1000540352208&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-34-Alpha-Go-and-Creativity-e16tnnb) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-34-alpha-go-and-creativity/id1503194218?i=1000540352208&uo=4) / [YouTube](https://www.youtube.com/watch?v=cku1O1EZYs8)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

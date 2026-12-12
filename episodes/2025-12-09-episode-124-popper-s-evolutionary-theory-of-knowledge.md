@@ -8,7 +8,7 @@ permalink: /episodes/124/
 
 # Episode 124: Popper's Evolutionary Theory of Knowledge
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-124-Poppers-Evolutionary-Theory-of-Knowledge-e3b20j1) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-124-poppers-evolutionary-theory-of-knowledge/id1503194218?i=1000740404850&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-124-Poppers-Evolutionary-Theory-of-Knowledge-e3b20j1) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-124-poppers-evolutionary-theory-of-knowledge/id1503194218?i=1000740404850&uo=4) / [YouTube](https://www.youtube.com/watch?v=h6cT8NMCtgc)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/11/
 
 # Episode 11: The Turing Principle and Artificial General Intelligence
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-11-The-Turing-Principle-and-Artificial-General-Intelligence-enojal) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-11-the-turing-principle-and-artificial/id1503194218?i=1000503592469&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-11-The-Turing-Principle-and-Artificial-General-Intelligence-enojal) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-11-the-turing-principle-and-artificial/id1503194218?i=1000503592469&uo=4) / [YouTube](https://www.youtube.com/watch?v=hO1ipw7cZ8I)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

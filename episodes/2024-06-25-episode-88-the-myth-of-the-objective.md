@@ -8,7 +8,7 @@ permalink: /episodes/88/
 
 # Episode 88: The Myth of the Objective
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-88-The-Myth-of-the-Objective-e2kcp13) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-88-the-myth-of-the-objective/id1503194218?i=1000660169836&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-88-The-Myth-of-the-Objective-e2kcp13) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-88-the-myth-of-the-objective/id1503194218?i=1000660169836&uo=4) / [YouTube](https://www.youtube.com/watch?v=Jdw5bR66e1w)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/133/
 
 # Episode 133: The Constitution of Knowledge
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-133-The-Constitution-of-Knowledge-e3e3vke) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-133-the-constitution-of-knowledge/id1503194218?i=1000749073559&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-133-The-Constitution-of-Knowledge-e3e3vke) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-133-the-constitution-of-knowledge/id1503194218?i=1000749073559&uo=4) / [YouTube](https://www.youtube.com/watch?v=_jFq-JP6-6w)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

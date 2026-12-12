@@ -8,7 +8,7 @@ permalink: /episodes/32/
 
 # Episode 32: Unsolved Problems in Physics Part 3 - Symmetry and Novelty
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-32-Unsolved-Problems-in-Physics-Part-3---Symmetry-and-Novelty-e16a0m0) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-32-unsolved-problems-in-physics-part-3-symmetry/id1503194218?i=1000537444053&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-32-Unsolved-Problems-in-Physics-Part-3---Symmetry-and-Novelty-e16a0m0) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-32-unsolved-problems-in-physics-part-3-symmetry/id1503194218?i=1000537444053&uo=4) / [YouTube](https://www.youtube.com/watch?v=dAFUieadGjc)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

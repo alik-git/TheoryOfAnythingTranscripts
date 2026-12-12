@@ -8,7 +8,7 @@ permalink: /episodes/28/
 
 # Episode 28: Reinforcement Learning and Q-Learning
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-28-Reinforcement-Learning-and-Q-Learning-e14vaqk) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-28-reinforcement-learning-and-q-learning/id1503194218?i=1000531440607&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-28-Reinforcement-Learning-and-Q-Learning-e14vaqk) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-28-reinforcement-learning-and-q-learning/id1503194218?i=1000531440607&uo=4) / [YouTube](https://www.youtube.com/watch?v=wxEClS95-TQ)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

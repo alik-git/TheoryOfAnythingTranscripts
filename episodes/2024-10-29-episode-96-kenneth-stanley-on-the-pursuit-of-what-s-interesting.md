@@ -8,7 +8,7 @@ permalink: /episodes/96/
 
 # Episode 96: Kenneth Stanley on the Pursuit of What’s Interesting
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-96-Kenneth-Stanley-on-the-Pursuit-of-Whats-Interesting-e2q666p) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-96-kenneth-stanley-on-the-pursuit-of/id1503194218?i=1000674854518&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-96-Kenneth-Stanley-on-the-Pursuit-of-Whats-Interesting-e2q666p) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-96-kenneth-stanley-on-the-pursuit-of/id1503194218?i=1000674854518&uo=4) / [YouTube](https://www.youtube.com/watch?v=se81D0lxldQ)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

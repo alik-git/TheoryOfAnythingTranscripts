@@ -8,7 +8,7 @@ permalink: /episodes/102/
 
 # Episode 102: Is IQ a Bit Scientifically Valid?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-102-Is-IQ-a-Bit-Scientifically-Valid-e2u2m1q) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-102-is-iq-a-bit-scientifically-valid/id1503194218?i=1000688881490&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-102-Is-IQ-a-Bit-Scientifically-Valid-e2u2m1q) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-102-is-iq-a-bit-scientifically-valid/id1503194218?i=1000688881490&uo=4) / [YouTube](https://www.youtube.com/watch?v=-h_zhLuAMog)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

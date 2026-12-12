@@ -8,7 +8,7 @@ permalink: /episodes/117/
 
 # Episode 117: Jonathan Rauch
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-117-Jonathan-Rauch-e38pfp2) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-117-jonathan-rauch/id1503194218?i=1000729315962&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-117-Jonathan-Rauch-e38pfp2) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-117-jonathan-rauch/id1503194218?i=1000729315962&uo=4) / [YouTube](https://www.youtube.com/watch?v=dhaETNYmIts)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

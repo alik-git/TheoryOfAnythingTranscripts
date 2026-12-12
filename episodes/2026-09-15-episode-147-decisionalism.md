@@ -8,7 +8,7 @@ permalink: /episodes/147/
 
 # Episode 147: Decisionalism
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-147-decisionalism/id1503194218?i=1000789777739)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-147-decisionalism/id1503194218?i=1000789777739) / [YouTube](https://www.youtube.com/watch?v=U_LBpochDRM)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

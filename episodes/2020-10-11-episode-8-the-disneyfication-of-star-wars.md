@@ -8,7 +8,7 @@ permalink: /episodes/8/
 
 # Episode 8: The Disneyfication of Star Wars
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-8-The-Disneyfication-of-Star-Wars-ektd0b) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-8-the-disneyfication-of-star-wars/id1503194218?i=1000494381544&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-8-The-Disneyfication-of-Star-Wars-ektd0b) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-8-the-disneyfication-of-star-wars/id1503194218?i=1000494381544&uo=4) / [YouTube](https://www.youtube.com/watch?v=mPka_DjPbfg)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

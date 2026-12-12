@@ -8,7 +8,7 @@ permalink: /episodes/94/
 
 # Episode 94: Stephen Hicks on Critical Rationalism vs Objectivism
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-94-Stephen-Hicks-on-Critical-Rationalism-vs-Objectivism-e2p2vt8) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-94-stephen-hicks-on-critical-rationalism-vs/id1503194218?i=1000671415161&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-94-Stephen-Hicks-on-Critical-Rationalism-vs-Objectivism-e2p2vt8) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-94-stephen-hicks-on-critical-rationalism-vs/id1503194218?i=1000671415161&uo=4) / [YouTube](https://www.youtube.com/watch?v=zbLQ_x4U-Hc)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

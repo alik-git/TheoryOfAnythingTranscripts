@@ -8,7 +8,7 @@ permalink: /episodes/45/
 
 # Episode 45: Adapting the The Wheel of Time for Television
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-45-Adapting-the-The-Wheel-of-Time-for-Television-e1fhe14) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-45-adapting-the-the-wheel-of-time-for-television/id1503194218?i=1000564494560&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-45-Adapting-the-The-Wheel-of-Time-for-Television-e1fhe14) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-45-adapting-the-the-wheel-of-time-for-television/id1503194218?i=1000564494560&uo=4) / [YouTube](https://www.youtube.com/watch?v=eCWpRfHRE5s)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

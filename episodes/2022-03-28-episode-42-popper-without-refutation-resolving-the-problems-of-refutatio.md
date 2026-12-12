@@ -8,7 +8,7 @@ permalink: /episodes/42/
 
 # Episode 42: Popper without Refutation & Resolving the Problems of Refutation (part 2)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-42-Popper-without-Refutation--Resolving-the-Problems-of-Refutation-part-2-e1gbpbn) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-42-popper-without-refutation-resolving-the/id1503194218?i=1000555428560&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-42-Popper-without-Refutation--Resolving-the-Problems-of-Refutation-part-2-e1gbpbn) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-42-popper-without-refutation-resolving-the/id1503194218?i=1000555428560&uo=4) / [YouTube](https://www.youtube.com/watch?v=lFgdcs5Z9tQ)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

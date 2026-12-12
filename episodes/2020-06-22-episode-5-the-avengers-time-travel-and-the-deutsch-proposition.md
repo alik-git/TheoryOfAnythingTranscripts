@@ -8,7 +8,7 @@ permalink: /episodes/5/
 
 # Episode 5: The Avengers, Time Travel, and The Deutsch Proposition
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-5-The-Avengers--Time-Travel--and-The-Deutsch-Proposition-efoh5p) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-5-the-avengers-time-travel-and/id1503194218?i=1000479106176&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-5-The-Avengers--Time-Travel--and-The-Deutsch-Proposition-efoh5p) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-5-the-avengers-time-travel-and/id1503194218?i=1000479106176&uo=4) / [YouTube](https://www.youtube.com/watch?v=LXKYwt-aRXM)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

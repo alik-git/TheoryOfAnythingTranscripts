@@ -8,7 +8,7 @@ permalink: /episodes/37/
 
 # Episode 37: Animal Intelligence and Knowledge Creation (part 1)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-37-Animal-Intelligence-and-Knowledge-Creation-part-1-e17t12j) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-37-animal-intelligence-and-knowledge-creation/id1503194218?i=1000544781022&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-37-Animal-Intelligence-and-Knowledge-Creation-part-1-e17t12j) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-37-animal-intelligence-and-knowledge-creation/id1503194218?i=1000544781022&uo=4) / [YouTube](https://www.youtube.com/watch?v=wFlIKfXQPfA)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

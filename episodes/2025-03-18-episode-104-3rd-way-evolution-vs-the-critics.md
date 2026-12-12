@@ -8,7 +8,7 @@ permalink: /episodes/104/
 
 # Episode 104: 3rd Way Evolution vs the Critics
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-104-3rd-Way-Evolution-vs-the-Critics-e3022ab) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-104-3rd-way-evolution-vs-the-critics/id1503194218?i=1000699635460&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-104-3rd-Way-Evolution-vs-the-Critics-e3022ab) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-104-3rd-way-evolution-vs-the-critics/id1503194218?i=1000699635460&uo=4) / [YouTube](https://www.youtube.com/watch?v=ocAuGYLZ_Qk)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

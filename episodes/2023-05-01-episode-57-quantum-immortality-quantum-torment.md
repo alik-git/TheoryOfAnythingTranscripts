@@ -8,7 +8,7 @@ permalink: /episodes/57/
 
 # Episode 57: Quantum Immortality / Quantum Torment
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-57-Quantum-Immortality--Quantum-Torment-e2382q4) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-57-quantum-immortality-quantum-torment/id1503194218?i=1000611277436&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-57-Quantum-Immortality--Quantum-Torment-e2382q4) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-57-quantum-immortality-quantum-torment/id1503194218?i=1000611277436&uo=4) / [YouTube](https://www.youtube.com/watch?v=pdHMEE_bR-k)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

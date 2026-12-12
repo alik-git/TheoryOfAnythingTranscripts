@@ -8,7 +8,7 @@ permalink: /episodes/151/
 
 # Episode 151: Cox's Theorem
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-151-coxs-theorem/id1503194218?i=1000799602153)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-151-coxs-theorem/id1503194218?i=1000799602153) / [YouTube](https://www.youtube.com/watch?v=uEsQJ6DemGQ)
 
 ## Transcript
 

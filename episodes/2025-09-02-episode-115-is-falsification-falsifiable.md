@@ -8,7 +8,7 @@ permalink: /episodes/115/
 
 # Episode 115: Is Falsification Falsifiable?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-115-Is-Falsification-Falsifiable-e37k29t) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-115-is-falsification-falsifiable/id1503194218?i=1000724543404&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-115-Is-Falsification-Falsifiable-e37k29t) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-115-is-falsification-falsifiable/id1503194218?i=1000724543404&uo=4) / [YouTube](https://www.youtube.com/watch?v=Rsl50WKSSa0)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

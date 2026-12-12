@@ -8,7 +8,7 @@ permalink: /episodes/86/
 
 # Episode 86: Fuzzy Categories, Essentialism, and Epistemology (Hofstadter Part 2)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-86-Fuzzy-Categories--Essentialism--and-Epistemology-Hofstadter-Part-2-e2id6oi) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-86-fuzzy-categories-essentialism-and/id1503194218?i=1000657022961&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-86-Fuzzy-Categories--Essentialism--and-Epistemology-Hofstadter-Part-2-e2id6oi) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-86-fuzzy-categories-essentialism-and/id1503194218?i=1000657022961&uo=4) / [YouTube](https://www.youtube.com/watch?v=rMFWA2gBQ7U)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

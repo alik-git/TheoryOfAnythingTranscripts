@@ -8,7 +8,7 @@ permalink: /episodes/87/
 
 # Episode 87: Is the Universal Explainer Hypothesis Falsifiable?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-87-Is-the-Universal-Explainer-Hypothesis-Falsifiable-e2kcood) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-87-is-the-universal-explainer-hypothesis/id1503194218?i=1000658602321&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-87-Is-the-Universal-Explainer-Hypothesis-Falsifiable-e2kcood) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-87-is-the-universal-explainer-hypothesis/id1503194218?i=1000658602321&uo=4) / [YouTube](https://www.youtube.com/watch?v=FdP3Fpm-XOE)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

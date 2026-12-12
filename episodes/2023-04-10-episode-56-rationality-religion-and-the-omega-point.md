@@ -8,7 +8,7 @@ permalink: /episodes/56/
 
 # Episode 56: Rationality, Religion, and the Omega Point
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-56-Rationality--Religion--and-the-Omega-Point-e2225ha) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-56-rationality-religion-and-the-omega-point/id1503194218?i=1000608154402&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-56-Rationality--Religion--and-the-Omega-Point-e2225ha) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-56-rationality-religion-and-the-omega-point/id1503194218?i=1000608154402&uo=4) / [YouTube](https://www.youtube.com/watch?v=FYbEwYZIenI)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

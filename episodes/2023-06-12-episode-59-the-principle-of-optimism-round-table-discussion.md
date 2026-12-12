@@ -8,7 +8,7 @@ permalink: /episodes/59/
 
 # Episode 59: The Principle of Optimism (Round Table Discussion)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-59-The-Principle-of-Optimism-Round-Table-Discussion-e25hkco) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-59-the-principle-of-optimism-round/id1503194218?i=1000616607030&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-59-The-Principle-of-Optimism-Round-Table-Discussion-e25hkco) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-59-the-principle-of-optimism-round/id1503194218?i=1000616607030&uo=4) / [YouTube](https://www.youtube.com/watch?v=Ym2hO3eP0yQ)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

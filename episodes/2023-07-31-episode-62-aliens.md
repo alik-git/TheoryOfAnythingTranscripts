@@ -8,7 +8,7 @@ permalink: /episodes/62/
 
 # Episode 62: Aliens!?!?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-62-Aliens-e27b34g) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-62-aliens/id1503194218?i=1000622897352&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-62-Aliens-e27b34g) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-62-aliens/id1503194218?i=1000622897352&uo=4) / [YouTube](https://www.youtube.com/watch?v=fqN8orEnGUE)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

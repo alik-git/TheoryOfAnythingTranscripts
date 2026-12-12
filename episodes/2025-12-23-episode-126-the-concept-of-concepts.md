@@ -8,7 +8,7 @@ permalink: /episodes/126/
 
 # Episode 126: The Concept of Concepts
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-126-The-Concept-of-Concepts-e3c66h5) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-126-the-concept-of-concepts/id1503194218?i=1000742455086&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-126-The-Concept-of-Concepts-e3c66h5) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-126-the-concept-of-concepts/id1503194218?i=1000742455086&uo=4) / [YouTube](https://www.youtube.com/watch?v=rnVi9fsjtSk)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

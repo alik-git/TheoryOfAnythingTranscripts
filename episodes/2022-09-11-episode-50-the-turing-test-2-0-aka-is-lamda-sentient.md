@@ -8,7 +8,7 @@ permalink: /episodes/50/
 
 # Episode 50: The Turing Test 2.0 (aka is LaMDA Sentient?)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-50-The-Turing-Test-2-0-aka-is-LaMDA-Sentient-e1nm3d0) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-50-the-turing-test-2-0-aka-is-lamda-sentient/id1503194218?i=1000579096994&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-50-The-Turing-Test-2-0-aka-is-LaMDA-Sentient-e1nm3d0) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-50-the-turing-test-2-0-aka-is-lamda-sentient/id1503194218?i=1000579096994&uo=4) / [YouTube](https://www.youtube.com/watch?v=4-2G7qlGBPI)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

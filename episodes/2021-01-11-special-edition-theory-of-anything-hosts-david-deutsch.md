@@ -7,7 +7,7 @@ nav_order: 9999
 
 # Special Edition: Theory of Anything Hosts David Deutsch
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Special-Edition-Theory-of-Anything-Hosts-David-Deutsch-eoq1s6) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/special-edition-theory-of-anything-hosts-david-deutsch/id1503194218?i=1000504908567&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Special-Edition-Theory-of-Anything-Hosts-David-Deutsch-eoq1s6) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/special-edition-theory-of-anything-hosts-david-deutsch/id1503194218?i=1000504908567&uo=4) / [YouTube](https://www.youtube.com/watch?v=Q_Cs5iNazB8)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

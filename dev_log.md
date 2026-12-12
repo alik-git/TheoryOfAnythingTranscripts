@@ -29,3 +29,7 @@ Added episode 152 with full and focused local ASR comparisons and speaker contro
 ## 2026-11-11 18:44:03 PST
 
 Applied the requested exact AI-assistance notice above every episode transcript and kept the detailed review note in small text at the bottom of episodes 147–152. All 153 transcript bodies remained identical apart from Jekyll whitespace normalization; placement and the build verified.
+
+## 2026-12-11 16:08:01 PST
+
+Added episodes 153–156 from Apple transcripts and YouTube captions with targeted listening. Verified 2,548 source sentences, 592 timestamp links, all 157 video matches, search and responsive layouts. Older transcript bodies are unchanged.

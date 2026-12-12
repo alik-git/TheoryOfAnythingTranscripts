@@ -8,7 +8,7 @@ permalink: /episodes/150/
 
 # Episode 150: Cosmic Optimism vs Cosmic Pessimism
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-150-cosmic-optimism-vs-cosmic-pessimism/id1503194218?i=1000797248521)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-150-cosmic-optimism-vs-cosmic-pessimism/id1503194218?i=1000797248521) / [YouTube](https://www.youtube.com/watch?v=_IJWpv_kWr4)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

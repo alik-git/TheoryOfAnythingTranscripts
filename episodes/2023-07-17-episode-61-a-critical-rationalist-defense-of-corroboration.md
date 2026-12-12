@@ -8,7 +8,7 @@ permalink: /episodes/61/
 
 # Episode 61: A Critical Rationalist Defense of Corroboration
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-61-A-Critical-Rationalist-Defense-of-Corroboration-e26fj9h) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-61-a-critical-rationalist-defense/id1503194218?i=1000621362624&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-61-A-Critical-Rationalist-Defense-of-Corroboration-e26fj9h) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-61-a-critical-rationalist-defense/id1503194218?i=1000621362624&uo=4) / [YouTube](https://www.youtube.com/watch?v=76zamn8KVT4)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

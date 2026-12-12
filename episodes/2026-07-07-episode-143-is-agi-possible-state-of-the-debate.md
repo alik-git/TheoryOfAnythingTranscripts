@@ -8,7 +8,7 @@ permalink: /episodes/143/
 
 # Episode 143: Is AGI Possible? (State of the Debate)
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-143-is-agi-possible-state-of-the-debate/id1503194218?i=1000775784880&uo=4)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-143-is-agi-possible-state-of-the-debate/id1503194218?i=1000775784880&uo=4) / [YouTube](https://www.youtube.com/watch?v=_UH4xXpTXvY)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/65/
 
 # Episode 65: Causality, Time, and Free Will
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-65-Causality--Time--and-Free-Will-e25hkud) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-65-causality-time-and-free-will/id1503194218?i=1000628225063&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-65-Causality--Time--and-Free-Will-e25hkud) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-65-causality-time-and-free-will/id1503194218?i=1000628225063&uo=4) / [YouTube](https://www.youtube.com/watch?v=50-SRGKkBa8)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

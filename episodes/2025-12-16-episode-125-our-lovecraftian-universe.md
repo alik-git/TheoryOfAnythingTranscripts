@@ -8,7 +8,7 @@ permalink: /episodes/125/
 
 # Episode 125: Our Lovecraftian Universe?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-125-Our-Lovecraftian-Universe-e3c63uj) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-125-our-lovecraftian-universe/id1503194218?i=1000740731627&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-125-Our-Lovecraftian-Universe-e3c63uj) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-125-our-lovecraftian-universe/id1503194218?i=1000740731627&uo=4) / [YouTube](https://www.youtube.com/watch?v=e-Bk_XgFa_A)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/18/
 
 # Episode 18: Idea Development through Error Correction
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-18-Idea-Development-through-Error-Correction-eorri6) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-18-idea-development-through-error-correction/id1503194218?i=1000513020147&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-18-Idea-Development-through-Error-Correction-eorri6) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-18-idea-development-through-error-correction/id1503194218?i=1000513020147&uo=4) / [YouTube](https://www.youtube.com/watch?v=8IaD3JDApb8)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

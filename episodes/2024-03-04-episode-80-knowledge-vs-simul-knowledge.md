@@ -8,7 +8,7 @@ permalink: /episodes/80/
 
 # Episode 80: Knowledge vs. Simul-Knowledge
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-80-Knowledge-vs--Simul-Knowledge-e2ghjem) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-80-knowledge-vs-simul-knowledge/id1503194218?i=1000647905634&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-80-Knowledge-vs--Simul-Knowledge-e2ghjem) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-80-knowledge-vs-simul-knowledge/id1503194218?i=1000647905634&uo=4) / [YouTube](https://www.youtube.com/watch?v=3tORAhB94xM)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

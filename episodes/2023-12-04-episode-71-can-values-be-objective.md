@@ -8,7 +8,7 @@ permalink: /episodes/71/
 
 # Episode 71: Can Values be Objective?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-71-Can-Values-be-Objective-e2atk1j) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-71-can-values-be-objective/id1503194218?i=1000637402845&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-71-Can-Values-be-Objective-e2atk1j) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-71-can-values-be-objective/id1503194218?i=1000637402845&uo=4) / [YouTube](https://www.youtube.com/watch?v=kATwBBwD0sw)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

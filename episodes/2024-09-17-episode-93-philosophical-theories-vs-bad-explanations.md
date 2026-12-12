@@ -8,7 +8,7 @@ permalink: /episodes/93/
 
 # Episode 93: Philosophical Theories vs Bad Explanations
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-93-Philosophical-Theories-vs-Bad-Explanations-e2nih6c) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-93-philosophical-theories-vs-bad-explanations/id1503194218?i=1000669812692&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-93-Philosophical-Theories-vs-Bad-Explanations-e2nih6c) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-93-philosophical-theories-vs-bad-explanations/id1503194218?i=1000669812692&uo=4) / [YouTube](https://www.youtube.com/watch?v=ad8X1_Xn9qQ)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/113/
 
 # Episode 113: Evolution, Collective Minds, and Static Societies
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-113-Evolution--Collective-Minds--and-Static-Societies-e359ue5) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-113-evolution-collective-minds-and-static/id1503194218?i=1000720882766&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-113-Evolution--Collective-Minds--and-Static-Societies-e359ue5) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-113-evolution-collective-minds-and-static/id1503194218?i=1000720882766&uo=4) / [YouTube](https://www.youtube.com/watch?v=ozTZg6ghxVA)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

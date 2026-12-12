@@ -8,7 +8,7 @@ permalink: /episodes/74/
 
 # Episode 74: The Problem of Open-Endedness
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-74-The-Problem-of-Open-Endedness-e2dkoph) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-74-the-problem-of-open-endedness/id1503194218?i=1000641680813&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-74-The-Problem-of-Open-Endedness-e2dkoph) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-74-the-problem-of-open-endedness/id1503194218?i=1000641680813&uo=4) / [YouTube](https://www.youtube.com/watch?v=E0ZpnSG8fMc)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

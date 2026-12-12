@@ -8,7 +8,7 @@ permalink: /episodes/89/
 
 # Episode 89: Tradition as a Source of Knowledge: Popper vs. Chesterton
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-89-Tradition-as-a-Source-of-Knowledge-Popper-vs--Chesterton-e2kcp4k) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-89-tradition-as-a-source-of-knowledge/id1503194218?i=1000661649166&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-89-Tradition-as-a-Source-of-Knowledge-Popper-vs--Chesterton-e2kcp4k) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-89-tradition-as-a-source-of-knowledge/id1503194218?i=1000661649166&uo=4) / [YouTube](https://www.youtube.com/watch?v=6i4_cnsOgN0)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

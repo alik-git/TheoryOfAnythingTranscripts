@@ -8,7 +8,7 @@ permalink: /episodes/95/
 
 # Episode 95: On Morality, Moralizing, and Elephant Jockeys (Round Table)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-95-On-Morality--Moralizing--and-Elephant-Jockeys-Round-Table-e2pkd7n) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-95-on-morality-moralizing-and-elephant/id1503194218?i=1000673157263&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-95-On-Morality--Moralizing--and-Elephant-Jockeys-Round-Table-e2pkd7n) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-95-on-morality-moralizing-and-elephant/id1503194218?i=1000673157263&uo=4) / [YouTube](https://www.youtube.com/watch?v=7WQquKrtuto)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

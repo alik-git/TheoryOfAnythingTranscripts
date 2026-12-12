@@ -8,7 +8,7 @@ permalink: /episodes/36/
 
 # Episode 36: Failure is an Option!
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-36-Failure-is-an-Option-e16tug3) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-36-failure-is-an-option/id1503194218?i=1000543339613&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-36-Failure-is-an-Option-e16tug3) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-36-failure-is-an-option/id1503194218?i=1000543339613&uo=4) / [YouTube](https://www.youtube.com/watch?v=rquUogm0OEg)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

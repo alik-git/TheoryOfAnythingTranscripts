@@ -8,7 +8,7 @@ permalink: /episodes/17/
 
 # Episode 17: Shiri's Scissor: Polarization and Politics
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-17-Shiris-Scissor-Polarization-and-Politics-eo7km8) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-17-shiris-scissor-polarization-and-politics/id1503194218?i=1000511084010&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-17-Shiris-Scissor-Polarization-and-Politics-eo7km8) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-17-shiris-scissor-polarization-and-politics/id1503194218?i=1000511084010&uo=4) / [YouTube](https://www.youtube.com/watch?v=o_fUvNRZ-tk)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

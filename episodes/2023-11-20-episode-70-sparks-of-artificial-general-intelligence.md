@@ -8,7 +8,7 @@ permalink: /episodes/70/
 
 # Episode 70: Sparks of Artificial General Intelligence?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-70-Sparks-of-Artificial-General-Intelligence-e2bq11e) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-70-sparks-of-artificial-general-intelligence/id1503194218?i=1000635400149&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-70-Sparks-of-Artificial-General-Intelligence-e2bq11e) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-70-sparks-of-artificial-general-intelligence/id1503194218?i=1000635400149&uo=4) / [YouTube](https://www.youtube.com/watch?v=va2AOpnoFFA)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

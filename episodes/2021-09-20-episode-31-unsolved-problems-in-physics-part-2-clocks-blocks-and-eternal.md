@@ -8,7 +8,7 @@ permalink: /episodes/31/
 
 # Episode 31: Unsolved Problems in Physics Part 2 - Clocks, Blocks, and Eternalism
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-31-Unsolved-Problems-in-Physics-Part-2---Clocks--Blocks--and-Eternalism-e15ech9) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-31-unsolved-problems-in-physics-part-2-clocks/id1503194218?i=1000535979389&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-31-Unsolved-Problems-in-Physics-Part-2---Clocks--Blocks--and-Eternalism-e15ech9) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-31-unsolved-problems-in-physics-part-2-clocks/id1503194218?i=1000535979389&uo=4) / [YouTube](https://www.youtube.com/watch?v=sSKjb6zMWGI)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

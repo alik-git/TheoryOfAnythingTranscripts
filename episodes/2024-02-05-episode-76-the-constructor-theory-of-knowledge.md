@@ -8,7 +8,7 @@ permalink: /episodes/76/
 
 # Episode 76: The Constructor Theory of Knowledge
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-76-The-Constructor-Theory-of-Knowledge-e2dsr7j) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-76-the-constructor-theory-of-knowledge/id1503194218?i=1000644186046&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-76-The-Constructor-Theory-of-Knowledge-e2dsr7j) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-76-the-constructor-theory-of-knowledge/id1503194218?i=1000644186046&uo=4) / [YouTube](https://www.youtube.com/watch?v=ABMdS-simDE)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

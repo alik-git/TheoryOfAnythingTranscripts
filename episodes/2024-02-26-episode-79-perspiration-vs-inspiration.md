@@ -8,7 +8,7 @@ permalink: /episodes/79/
 
 # Episode 79: Perspiration vs Inspiration
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-79-Perspiration-vs-Inspiration-e2dtakh) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-79-perspiration-vs-inspiration/id1503194218?i=1000646848006&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-79-Perspiration-vs-Inspiration-e2dtakh) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-79-perspiration-vs-inspiration/id1503194218?i=1000646848006&uo=4) / [YouTube](https://www.youtube.com/watch?v=Jhfwxf20FZg)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

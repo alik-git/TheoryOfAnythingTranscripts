@@ -8,7 +8,7 @@ permalink: /episodes/7/
 
 # Episode 7: Lies, Damn Lies, and Statistics
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-7-Lies--Damn-Lies--and-Statistics-egbd89) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-7-lies-damn-lies-and-statistics/id1503194218?i=1000482727389&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-7-Lies--Damn-Lies--and-Statistics-egbd89) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-7-lies-damn-lies-and-statistics/id1503194218?i=1000482727389&uo=4) / [YouTube](https://www.youtube.com/watch?v=bZGAwUxO3CM)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

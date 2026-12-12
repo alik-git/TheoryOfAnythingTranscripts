@@ -8,7 +8,7 @@ permalink: /episodes/136/
 
 # Episode 136: Michael Golding on Mental Illness and Universal Explainers
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-136-michael-golding-on-mental-illness-and/id1503194218?i=1000758412469&uo=4)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-136-michael-golding-on-mental-illness-and/id1503194218?i=1000758412469&uo=4) / [YouTube](https://www.youtube.com/watch?v=Rl5UbbKuc54)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

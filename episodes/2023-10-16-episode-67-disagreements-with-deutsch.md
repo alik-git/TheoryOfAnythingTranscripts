@@ -8,7 +8,7 @@ permalink: /episodes/67/
 
 # Episode 67: Disagreements with Deutsch
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-67-Disagreements-with-Deutsch-e28s84a) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-67-disagreements-with-deutsch/id1503194218?i=1000631438962&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-67-Disagreements-with-Deutsch-e28s84a) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-67-disagreements-with-deutsch/id1503194218?i=1000631438962&uo=4) / [YouTube](https://www.youtube.com/watch?v=obOHE6Rn7Wk)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

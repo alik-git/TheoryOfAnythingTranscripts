@@ -8,7 +8,7 @@ permalink: /episodes/83/
 
 # Episode 83: Popper's Second Axis (aka Bruce's Epistemology?)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-83-Poppers-Second-Axis-aka-Bruces-Epistemology-e2id1rf) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-83-poppers-second-axis-aka-bruces-epistemology/id1503194218?i=1000652484129&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-83-Poppers-Second-Axis-aka-Bruces-Epistemology-e2id1rf) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-83-poppers-second-axis-aka-bruces-epistemology/id1503194218?i=1000652484129&uo=4) / [YouTube](https://www.youtube.com/watch?v=qwBeapOhW1k)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

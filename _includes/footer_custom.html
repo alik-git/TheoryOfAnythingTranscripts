@@ -1,5 +1,8 @@
 <p class="text-small text-grey-dk-100 mb-0">
-  {% if page.nav_order >= 147 and page.nav_order <= 152 %}
+  {% if page.youtube_captions %}
+  These transcripts were checked against Apple Podcasts and YouTube captions, with selected passages checked against the audio.
+  Brackets mark unclear wording. Select a timestamp to watch that part on YouTube.
+  {% elsif page.nav_order >= 147 and page.nav_order <= 152 %}
   Edited from the preserved Apple transcript using a separate full speech-recognition pass and focused audio retranscription.
   No personal auditory listening was performed. Square brackets identify unresolved wording or editorial notices.
   Unidentified speaker marks insufficiently supported voices and need not identify the same person each time.

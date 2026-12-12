@@ -8,7 +8,7 @@ permalink: /episodes/53/
 
 # Episode 53: Universality and IQ - Part 1
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-53-Universality-and-IQ---Part-1-e1v4hjs) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-53-universality-and-iq-part-1/id1503194218?i=1000600247447&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-53-Universality-and-IQ---Part-1-e1v4hjs) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-53-universality-and-iq-part-1/id1503194218?i=1000600247447&uo=4) / [YouTube](https://www.youtube.com/watch?v=pQ-hNaPw1Ng)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

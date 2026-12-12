@@ -8,7 +8,7 @@ permalink: /episodes/84/
 
 # Episode 84: Are Video Games Harmful to Children?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-84-Are-Video-Games-Harmful-to-Children-e2id31q) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-84-are-video-games-harmful-to-children/id1503194218?i=1000654040394&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-84-Are-Video-Games-Harmful-to-Children-e2id31q) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-84-are-video-games-harmful-to-children/id1503194218?i=1000654040394&uo=4) / [YouTube](https://www.youtube.com/watch?v=1Ef0D_GrMFY)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

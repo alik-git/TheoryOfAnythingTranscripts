@@ -8,7 +8,7 @@ permalink: /episodes/6/
 
 # Episode 6: Dancing the Ancient Forms
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-6-Dancing-the-Ancient-Forms-eg22re) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-6-dancing-the-ancient-forms/id1503194218?i=1000480105795&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-6-Dancing-the-Ancient-Forms-eg22re) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-6-dancing-the-ancient-forms/id1503194218?i=1000480105795&uo=4) / [YouTube](https://www.youtube.com/watch?v=7wascWH6dTc)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

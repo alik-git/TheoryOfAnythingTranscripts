@@ -8,7 +8,7 @@ permalink: /episodes/120/
 
 # Episode 120: Popper on Trial
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-120-Popper-on-Trial-e39ef76) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-120-popper-on-trial/id1503194218?i=1000736258065&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-120-Popper-on-Trial-e39ef76) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-120-popper-on-trial/id1503194218?i=1000736258065&uo=4) / [YouTube](https://www.youtube.com/watch?v=axiLEy0pilE)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

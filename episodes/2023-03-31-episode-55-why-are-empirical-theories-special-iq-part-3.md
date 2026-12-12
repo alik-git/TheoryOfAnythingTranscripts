@@ -8,7 +8,7 @@ permalink: /episodes/55/
 
 # Episode 55: Why are Empirical Theories Special? (IQ part 3)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-55-Why-are-Empirical-Theories-Special--IQ-part-3-e21ffpt) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-55-why-are-empirical-theories-special-iq-part-3/id1503194218?i=1000606789434&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-55-Why-are-Empirical-Theories-Special--IQ-part-3-e21ffpt) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-55-why-are-empirical-theories-special-iq-part-3/id1503194218?i=1000606789434&uo=4) / [YouTube](https://www.youtube.com/watch?v=vl4ZZF5UowY)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/2/
 
 # Episode 2: Is the Scientific Method Wrong?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-2-Is-the-Scientific-Method-Wrong-ed26o1) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-2-is-the-scientific-method-wrong/id1503194218?i=1000472140198&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-2-Is-the-Scientific-Method-Wrong-ed26o1) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-2-is-the-scientific-method-wrong/id1503194218?i=1000472140198&uo=4) / [YouTube](https://www.youtube.com/watch?v=JYJV3tHe5k8)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

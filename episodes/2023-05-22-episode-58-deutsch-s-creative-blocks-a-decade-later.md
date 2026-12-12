@@ -8,7 +8,7 @@ permalink: /episodes/58/
 
 # Episode 58: Deutsch's "Creative Blocks": A Decade Later
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-58-Deutschs-Creative-Blocks-A-Decade-Later-e2383cr) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-58-deutschs-creative-blocks-a-decade-later/id1503194218?i=1000613955139&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-58-Deutschs-Creative-Blocks-A-Decade-Later-e2383cr) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-58-deutschs-creative-blocks-a-decade-later/id1503194218?i=1000613955139&uo=4) / [YouTube](https://www.youtube.com/watch?v=bIKU3oOP2ak)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

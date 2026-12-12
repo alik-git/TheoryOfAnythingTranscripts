@@ -8,7 +8,7 @@ permalink: /episodes/81/
 
 # Episode 81: Easy to Varyness vs Ad Hocness
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-81-Easy-to-Varyness-vs-Ad-Hocness-e2h55p6) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-81-easy-to-varyness-vs-ad-hocness/id1503194218?i=1000649701160&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-81-Easy-to-Varyness-vs-Ad-Hocness-e2h55p6) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-81-easy-to-varyness-vs-ad-hocness/id1503194218?i=1000649701160&uo=4) / [YouTube](https://www.youtube.com/watch?v=tNPGZm9pMfc)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

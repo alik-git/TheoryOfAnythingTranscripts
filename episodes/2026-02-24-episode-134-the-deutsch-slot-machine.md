@@ -8,7 +8,7 @@ permalink: /episodes/134/
 
 # Episode 134: The Deutsch Slot Machine
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-134-The-Deutsch-Slot-Machine-e3evq74) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-134-the-deutsch-slot-machine/id1503194218?i=1000751184028&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-134-The-Deutsch-Slot-Machine-e3evq74) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-134-the-deutsch-slot-machine/id1503194218?i=1000751184028&uo=4) / [YouTube](https://www.youtube.com/watch?v=lUzqI1jjA3U)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

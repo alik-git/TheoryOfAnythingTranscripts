@@ -8,7 +8,7 @@ permalink: /episodes/51/
 
 # Episode 51: Was Karl Popper Dogmatic?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-51-Was-Karl-Popper-Dogmatic-e1obs0m) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-51-was-karl-popper-dogmatic/id1503194218?i=1000581279001&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-51-Was-Karl-Popper-Dogmatic-e1obs0m) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-51-was-karl-popper-dogmatic/id1503194218?i=1000581279001&uo=4) / [YouTube](https://www.youtube.com/watch?v=o4-olM6vpl0)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

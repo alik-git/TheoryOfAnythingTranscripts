@@ -8,7 +8,7 @@ permalink: /episodes/140/
 
 # Episode 140: Immunizing Stratagems
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-140-immunizing-stratagems/id1503194218?i=1000768549599&uo=4)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-140-immunizing-stratagems/id1503194218?i=1000768549599&uo=4) / [YouTube](https://www.youtube.com/watch?v=pKw21oWkOCQ)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/63/
 
 # Episode 63: Brian Boutwell on Twin Studies and Heritability
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-63-Brian-Boutwell-on-Twin-Studies-and-Heritability-e2711p2) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-63-brian-boutwell-on-twin-studies-and-heritability/id1503194218?i=1000624360510&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-63-Brian-Boutwell-on-Twin-Studies-and-Heritability-e2711p2) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-63-brian-boutwell-on-twin-studies-and-heritability/id1503194218?i=1000624360510&uo=4) / [YouTube](https://www.youtube.com/watch?v=N0F68B9dGws)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

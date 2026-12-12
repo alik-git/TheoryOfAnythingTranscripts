@@ -8,7 +8,7 @@ permalink: /episodes/77/
 
 # Episode 77: Counter Examples To Deutsch's Theory of Knowledge?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-77-Counter-Examples-To-Deutschs-Theory-of-Knowledge-e2dt28g) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-77-counter-examples-to-deutschs-theory-of/id1503194218?i=1000645009935&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-77-Counter-Examples-To-Deutschs-Theory-of-Knowledge-e2dt28g) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-77-counter-examples-to-deutschs-theory-of/id1503194218?i=1000645009935&uo=4) / [YouTube](https://www.youtube.com/watch?v=tdmn21y8oMw)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

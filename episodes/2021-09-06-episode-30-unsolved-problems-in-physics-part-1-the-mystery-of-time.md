@@ -8,7 +8,7 @@ permalink: /episodes/30/
 
 # Episode 30: Unsolved Problems in Physics Part 1 — The Mystery of Time
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-30-Unsolved-Problems-in-Physics-Part-1---The-Mystery-of-Time-e159u62) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-30-unsolved-problems-in-physics-part-1-the/id1503194218?i=1000534423802&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-30-Unsolved-Problems-in-Physics-Part-1---The-Mystery-of-Time-e159u62) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-30-unsolved-problems-in-physics-part-1-the/id1503194218?i=1000534423802&uo=4) / [YouTube](https://www.youtube.com/watch?v=V3bE-YVV0J8)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

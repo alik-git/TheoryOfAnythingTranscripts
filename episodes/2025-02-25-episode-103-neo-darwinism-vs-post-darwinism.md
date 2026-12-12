@@ -8,7 +8,7 @@ permalink: /episodes/103/
 
 # Episode 103: Neo-Darwinism vs Post-Darwinism
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-103-Neo-Darwinism-vs-Post-Darwinism-e2ulbmi) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-103-neo-darwinism-vs-post-darwinism/id1503194218?i=1000695850141&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-103-Neo-Darwinism-vs-Post-Darwinism-e2ulbmi) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-103-neo-darwinism-vs-post-darwinism/id1503194218?i=1000695850141&uo=4) / [YouTube](https://www.youtube.com/watch?v=tEWZTmmUtks)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

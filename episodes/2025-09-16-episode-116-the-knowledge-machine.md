@@ -8,7 +8,7 @@ permalink: /episodes/116/
 
 # Episode 116: The Knowledge Machine
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-116-The-Knowledge-Machine-e387ia0) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-116-the-knowledge-machine/id1503194218?i=1000727044612&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-116-The-Knowledge-Machine-e387ia0) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-116-the-knowledge-machine/id1503194218?i=1000727044612&uo=4) / [YouTube](https://www.youtube.com/watch?v=0akhF5_ser0)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

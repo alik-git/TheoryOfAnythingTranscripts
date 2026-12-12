@@ -8,7 +8,7 @@ permalink: /episodes/3/
 
 # Episode 3: The Popper-Deutsch Solution
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-3-The-Popper-Deutsch-Solution-ede6v5) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-3-the-popper-deutsch-solution/id1503194218?i=1000473092691&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-3-The-Popper-Deutsch-Solution-ede6v5) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-3-the-popper-deutsch-solution/id1503194218?i=1000473092691&uo=4) / [YouTube](https://www.youtube.com/watch?v=-w6KXp8QKf0)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

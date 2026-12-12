@@ -8,7 +8,7 @@ permalink: /episodes/27/
 
 # Episode 27: Chiara Marletto and Constructor Theory
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-27-Chiara-Marletto-and-Constructor-Theory-e13ttsf) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-27-chiara-marletto-and-constructor-theory/id1503194218?i=1000530071236&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-27-Chiara-Marletto-and-Constructor-Theory-e13ttsf) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-27-chiara-marletto-and-constructor-theory/id1503194218?i=1000530071236&uo=4) / [YouTube](https://www.youtube.com/watch?v=4s2F25DMgj8)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

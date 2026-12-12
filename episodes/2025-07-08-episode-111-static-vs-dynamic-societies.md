@@ -8,7 +8,7 @@ permalink: /episodes/111/
 
 # Episode 111: Static vs Dynamic Societies
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-111-Static-vs-Dynamic-Societies-e34htqi) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-111-static-vs-dynamic-societies/id1503194218?i=1000716311432&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-111-Static-vs-Dynamic-Societies-e34htqi) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-111-static-vs-dynamic-societies/id1503194218?i=1000716311432&uo=4) / [YouTube](https://www.youtube.com/watch?v=mN2dJdKII5E)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/14/
 
 # Episode 14: Theories of Artificial General Intelligence
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-14-Theories-of-Artificial-General-Intelligence-enov99) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-14-theories-of-artificial-general-intelligence/id1503194218?i=1000505543955&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-14-Theories-of-Artificial-General-Intelligence-enov99) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-14-theories-of-artificial-general-intelligence/id1503194218?i=1000505543955&uo=4) / [YouTube](https://www.youtube.com/watch?v=JyZc6G38wTA)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

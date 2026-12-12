@@ -8,7 +8,7 @@ permalink: /episodes/130/
 
 # Episode 130: The "Pseudo Deutsch Theory of Knowledge"
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-130-The-Pseudo-Deutsch-Theory-of-Knowledge-e3cvtan) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-130-the-pseudo-deutsch-theory-of-knowledge/id1503194218?i=1000745888575&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-130-The-Pseudo-Deutsch-Theory-of-Knowledge-e3cvtan) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-130-the-pseudo-deutsch-theory-of-knowledge/id1503194218?i=1000745888575&uo=4) / [YouTube](https://www.youtube.com/watch?v=WhQBSt4CWwQ)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

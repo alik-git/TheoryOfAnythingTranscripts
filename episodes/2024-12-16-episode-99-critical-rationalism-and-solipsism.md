@@ -8,7 +8,7 @@ permalink: /episodes/99/
 
 # Episode 99: Critical Rationalism and Solipsism
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-99-Critical-Rationalism-and-Solipsism-e2sc30c) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-99-critical-rationalism-and-solipsism/id1503194218?i=1000680554594&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-99-Critical-Rationalism-and-Solipsism-e2sc30c) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-99-critical-rationalism-and-solipsism/id1503194218?i=1000680554594&uo=4) / [YouTube](https://www.youtube.com/watch?v=70TGNjRqNtw)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

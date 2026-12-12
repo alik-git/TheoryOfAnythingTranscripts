@@ -8,7 +8,7 @@ permalink: /episodes/15/
 
 # Episode 15: Radical Candor - Giving Criticism In a Business Environment
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-15-Radical-Candor---Giving-Criticism-In-a-Business-Environment-eo2hlq) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-15-radical-candor-giving-criticism-in-a/id1503194218?i=1000507268794&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-15-Radical-Candor---Giving-Criticism-In-a-Business-Environment-eo2hlq) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-15-radical-candor-giving-criticism-in-a/id1503194218?i=1000507268794&uo=4) / [YouTube](https://www.youtube.com/watch?v=nwrttTEpZIY)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

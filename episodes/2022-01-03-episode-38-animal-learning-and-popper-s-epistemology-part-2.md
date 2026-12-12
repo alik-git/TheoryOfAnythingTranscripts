@@ -8,7 +8,7 @@ permalink: /episodes/38/
 
 # Episode 38: Animal Learning and Popper's Epistemology (part 2)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-38-Animal-Learning-and-Poppers-Epistemology-part-2-e1b2c3m) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-38-animal-learning-and-poppers-epistemology-part-2/id1503194218?i=1000546763250&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-38-Animal-Learning-and-Poppers-Epistemology-part-2-e1b2c3m) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-38-animal-learning-and-poppers-epistemology-part-2/id1503194218?i=1000546763250&uo=4) / [YouTube](https://www.youtube.com/watch?v=SNTGcQNvv7M)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

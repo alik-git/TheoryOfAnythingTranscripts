@@ -8,7 +8,7 @@ permalink: /episodes/142/
 
 # Episode 142: Self Deception and Dogmatism
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-142-self-deception-and-dogmatism/id1503194218?i=1000772952577&uo=4)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-142-self-deception-and-dogmatism/id1503194218?i=1000772952577&uo=4) / [YouTube](https://www.youtube.com/watch?v=F3l7okVJ7Z4)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

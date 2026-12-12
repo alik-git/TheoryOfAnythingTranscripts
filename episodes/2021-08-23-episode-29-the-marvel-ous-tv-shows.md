@@ -8,7 +8,7 @@ permalink: /episodes/29/
 
 # Episode 29: The Marvel[ous] TV Shows
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-29-The-Marvelous-TV-Shows-e150r4v) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-29-the-marvel-ous-tv-shows/id1503194218?i=1000532778815&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-29-The-Marvelous-TV-Shows-e150r4v) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-29-the-marvel-ous-tv-shows/id1503194218?i=1000532778815&uo=4) / [YouTube](https://www.youtube.com/watch?v=R6YCl57_p0Q)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

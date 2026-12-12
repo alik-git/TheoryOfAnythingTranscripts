@@ -8,7 +8,7 @@ permalink: /episodes/110/
 
 # Episode 110: Brave New World vs. 1984 (round table discussion)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-110-Brave-New-World-vs--1984-round-table-discussion-e34htm5) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-110-brave-new-world-vs-1984-round-table-discussion/id1503194218?i=1000714345565&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-110-Brave-New-World-vs--1984-round-table-discussion-e34htm5) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-110-brave-new-world-vs-1984-round-table-discussion/id1503194218?i=1000714345565&uo=4) / [YouTube](https://www.youtube.com/watch?v=8OuCrsr240g)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

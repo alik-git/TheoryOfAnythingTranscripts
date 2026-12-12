@@ -8,7 +8,7 @@ permalink: /episodes/46/
 
 # Episode 46: Narcissism and Other Mental Disorders
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-46-Narcissism-and-Other-Mental-Disorders-e1hhugg) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-46-narcissism-and-other-mental-disorders/id1503194218?i=1000566201720&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-46-Narcissism-and-Other-Mental-Disorders-e1hhugg) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-46-narcissism-and-other-mental-disorders/id1503194218?i=1000566201720&uo=4) / [YouTube](https://www.youtube.com/watch?v=_WsZop9AFsI)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

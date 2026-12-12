@@ -8,7 +8,7 @@ permalink: /episodes/69/
 
 # Episode 69: Social Science and Critical Rationalism
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-69-Social-Science-and-Critical-Rationalism-e28siu0) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-69-social-science-and-critical-rationalism/id1503194218?i=1000633821883&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-69-Social-Science-and-Critical-Rationalism-e28siu0) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-69-social-science-and-critical-rationalism/id1503194218?i=1000633821883&uo=4) / [YouTube](https://www.youtube.com/watch?v=lY2WSp2ZkyQ)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

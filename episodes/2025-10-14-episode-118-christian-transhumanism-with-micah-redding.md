@@ -8,7 +8,7 @@ permalink: /episodes/118/
 
 # Episode 118: Christian Transhumanism (with Micah Redding)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-118-Christian-Transhumanism-with-Micah-Redding-e38pfvu) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-118-christian-transhumanism-with-micah-redding/id1503194218?i=1000731786532&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-118-Christian-Transhumanism-with-Micah-Redding-e38pfvu) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-118-christian-transhumanism-with-micah-redding/id1503194218?i=1000731786532&uo=4) / [YouTube](https://www.youtube.com/watch?v=CjHNeKxjaaw)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

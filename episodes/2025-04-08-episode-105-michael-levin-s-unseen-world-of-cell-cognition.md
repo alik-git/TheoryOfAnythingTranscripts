@@ -8,7 +8,7 @@ permalink: /episodes/105/
 
 # Episode 105: Michael Levin's Unseen World of Cell Cognition
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-105-Michael-Levins-Unseen-World-of-Cell-Cognition-e30hevv) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-105-michael-levins-unseen-world-of-cell-cognition/id1503194218?i=1000702688540&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-105-Michael-Levins-Unseen-World-of-Cell-Cognition-e30hevv) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-105-michael-levins-unseen-world-of-cell-cognition/id1503194218?i=1000702688540&uo=4) / [YouTube](https://www.youtube.com/watch?v=74C3ZvN2eEA)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

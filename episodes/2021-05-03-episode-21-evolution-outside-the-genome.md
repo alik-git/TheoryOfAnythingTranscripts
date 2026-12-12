@@ -8,7 +8,7 @@ permalink: /episodes/21/
 
 # Episode 21: Evolution Outside the Genome
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-21-Evolution-Outside-the-Genome-ev43or) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-21-evolution-outside-the-genome/id1503194218?i=1000519822363&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-21-Evolution-Outside-the-Genome-ev43or) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-21-evolution-outside-the-genome/id1503194218?i=1000519822363&uo=4) / [YouTube](https://www.youtube.com/watch?v=suB4ys6q2o0)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

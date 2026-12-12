@@ -8,7 +8,7 @@ permalink: /episodes/13/
 
 # Episode 13: Objections to Artificial General Intelligence
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-13-Objections-to-Artificial-General-Intelligence-enouuj) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-13-objections-to-artificial-general-intelligence/id1503194218?i=1000504857177&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-13-Objections-to-Artificial-General-Intelligence-enouuj) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-13-objections-to-artificial-general-intelligence/id1503194218?i=1000504857177&uo=4) / [YouTube](https://www.youtube.com/watch?v=5k_P3Y4451g)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

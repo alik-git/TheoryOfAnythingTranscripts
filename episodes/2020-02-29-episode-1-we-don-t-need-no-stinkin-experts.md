@@ -8,7 +8,7 @@ permalink: /episodes/1/
 
 # Episode 1: We Don't Need No Stinkin' Experts
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-1-We-Dont-Need-No-Stinkin-Experts-eb5l9j) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-1-we-dont-need-no-stinkin-experts/id1503194218?i=1000468682092&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-1-We-Dont-Need-No-Stinkin-Experts-eb5l9j) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-1-we-dont-need-no-stinkin-experts/id1503194218?i=1000468682092&uo=4) / [YouTube](https://www.youtube.com/watch?v=z4ucoCqDPYY)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

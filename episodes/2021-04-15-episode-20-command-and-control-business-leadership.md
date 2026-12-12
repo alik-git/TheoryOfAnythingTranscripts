@@ -8,7 +8,7 @@ permalink: /episodes/20/
 
 # Episode 20: Command and Control Business Leadership
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-20-Command-and-Control-Business-Leadership-err6eg) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-20-command-and-control-business-leadership/id1503194218?i=1000517221345&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-20-Command-and-Control-Business-Leadership-err6eg) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-20-command-and-control-business-leadership/id1503194218?i=1000517221345&uo=4) / [YouTube](https://www.youtube.com/watch?v=Q8O7INPJLS4)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

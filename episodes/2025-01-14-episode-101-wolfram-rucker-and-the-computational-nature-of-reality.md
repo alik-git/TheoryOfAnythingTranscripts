@@ -8,7 +8,7 @@ permalink: /episodes/101/
 
 # Episode 101: Wolfram, Rucker, and the Computational Nature of Reality
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-101-Wolfram--Rucker--and-the-Computational-Nature-of-Reality-e2tb9in) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-101-wolfram-rucker-and-the-computational/id1503194218?i=1000683927524&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-101-Wolfram--Rucker--and-the-Computational-Nature-of-Reality-e2tb9in) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-101-wolfram-rucker-and-the-computational/id1503194218?i=1000683927524&uo=4) / [YouTube](https://www.youtube.com/watch?v=GmlLweFqhB4)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

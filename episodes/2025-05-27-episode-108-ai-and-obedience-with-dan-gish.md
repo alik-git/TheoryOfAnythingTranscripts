@@ -8,7 +8,7 @@ permalink: /episodes/108/
 
 # Episode 108: AI and Obedience (with Dan Gish)
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-108-AI-and-Obedience-with-Dan-Gish-e33806m) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-108-ai-and-obedience-with-dan-gish/id1503194218?i=1000710092606&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-108-AI-and-Obedience-with-Dan-Gish-e33806m) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-108-ai-and-obedience-with-dan-gish/id1503194218?i=1000710092606&uo=4) / [YouTube](https://www.youtube.com/watch?v=L6yyXPkSQRc)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

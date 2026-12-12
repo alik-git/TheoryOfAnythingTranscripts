@@ -8,7 +8,7 @@ permalink: /episodes/19/
 
 # Episode 19: Why Don't Businesses Emphasize Error Correction?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-19-Why-Dont-Businesses-Emphasize-Error-Correction-eqdl23) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-19-why-dont-businesses-emphasize-error-correction/id1503194218?i=1000515325021&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-19-Why-Dont-Businesses-Emphasize-Error-Correction-eqdl23) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-19-why-dont-businesses-emphasize-error-correction/id1503194218?i=1000515325021&uo=4) / [YouTube](https://www.youtube.com/watch?v=HyasG1IkSyo)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

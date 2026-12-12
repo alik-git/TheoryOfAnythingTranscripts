@@ -8,7 +8,7 @@ permalink: /episodes/52/
 
 # Episode 52: Is Being Dogmatic Ever a Good Thing?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-52-Is-Being-Dogmatic-Ever-a-Good-Thing-e1th660) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-52-is-being-dogmatic-ever-a-good-thing/id1503194218?i=1000594618025&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-52-Is-Being-Dogmatic-Ever-a-Good-Thing-e1th660) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-52-is-being-dogmatic-ever-a-good-thing/id1503194218?i=1000594618025&uo=4) / [YouTube](https://www.youtube.com/watch?v=UjZtK9p82bM)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

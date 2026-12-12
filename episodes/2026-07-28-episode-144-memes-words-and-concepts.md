@@ -8,7 +8,7 @@ permalink: /episodes/144/
 
 # Episode 144: Memes, Words, and Concepts
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-144-memes-words-and-concepts/id1503194218?i=1000778696341&uo=4)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-144-memes-words-and-concepts/id1503194218?i=1000778696341&uo=4) / [YouTube](https://www.youtube.com/watch?v=zCjhpC3xL8s)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

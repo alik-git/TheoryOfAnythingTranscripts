@@ -8,7 +8,7 @@ permalink: /episodes/60/
 
 # Episode 60: Learning, Work, and Art in the Age of ChatGPT
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-60-Learning--Work--and-Art-in-the-Age-of-ChatGPT-e25hkoo) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-60-learning-work-and-art-in-the-age-of-chatgpt/id1503194218?i=1000619101667&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-60-Learning--Work--and-Art-in-the-Age-of-ChatGPT-e25hkoo) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-60-learning-work-and-art-in-the-age-of-chatgpt/id1503194218?i=1000619101667&uo=4) / [YouTube](https://www.youtube.com/watch?v=SL2ZjRwf840)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

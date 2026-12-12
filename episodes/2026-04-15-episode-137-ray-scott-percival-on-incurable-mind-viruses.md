@@ -8,7 +8,7 @@ permalink: /episodes/137/
 
 # Episode 137: Ray Scott Percival on Incurable Mind Viruses
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-137-ray-scott-percival-on-incurable-mind-viruses/id1503194218?i=1000761525708&uo=4)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-137-ray-scott-percival-on-incurable-mind-viruses/id1503194218?i=1000761525708&uo=4) / [YouTube](https://www.youtube.com/watch?v=0UQi-Vy7Luw)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

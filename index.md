@@ -10,7 +10,7 @@ nav_order: 1
 
 ## Links To The Podcast
 
-[Spotify](https://open.spotify.com/show/0bmymUJs50SVO1WkqfrccB) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/the-theory-of-anything/id1503194218)
+[Spotify](https://open.spotify.com/show/0bmymUJs50SVO1WkqfrccB) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/the-theory-of-anything/id1503194218) / [YouTube](https://www.youtube.com/@theoryofanything6137)
 
 ## Episodes
 

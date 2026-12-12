@@ -8,7 +8,7 @@ permalink: /episodes/23/
 
 # Episode 23: Many Worlds Quantum Mechanics
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-23-Many-Worlds-Quantum-Mechanics-e11rtgu) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-23-many-worlds-quantum-mechanics/id1503194218?i=1000523619665&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-23-Many-Worlds-Quantum-Mechanics-e11rtgu) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-23-many-worlds-quantum-mechanics/id1503194218?i=1000523619665&uo=4) / [YouTube](https://www.youtube.com/watch?v=K1_dAc-1En8)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

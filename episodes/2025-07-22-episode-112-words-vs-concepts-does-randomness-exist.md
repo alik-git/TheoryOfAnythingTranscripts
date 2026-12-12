@@ -8,7 +8,7 @@ permalink: /episodes/112/
 
 # Episode 112: Words vs Concepts: Does 'Randomness' Exist?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-112-Words-vs-Concepts-Does-Randomness-Exist-e359tjt) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-112-words-vs-concepts-does-randomness-exist/id1503194218?i=1000718460348&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-112-Words-vs-Concepts-Does-Randomness-Exist-e359tjt) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-112-words-vs-concepts-does-randomness-exist/id1503194218?i=1000718460348&uo=4) / [YouTube](https://www.youtube.com/watch?v=vq7O2B-5ZX0)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

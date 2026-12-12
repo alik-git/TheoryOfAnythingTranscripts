@@ -8,7 +8,7 @@ permalink: /episodes/25/
 
 # Episode 25: Universal Darwinism - Does Artificial Intelligence Create Knowledge?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-25-Universal-Darwinism---Does-Artificial-Intelligence-Create-Knowledge-e11kj0h) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-25-universal-darwinism-does-artificial-intelligence/id1503194218?i=1000527084123&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-25-Universal-Darwinism---Does-Artificial-Intelligence-Create-Knowledge-e11kj0h) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-25-universal-darwinism-does-artificial-intelligence/id1503194218?i=1000527084123&uo=4) / [YouTube](https://www.youtube.com/watch?v=eL9saSmbN3s)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

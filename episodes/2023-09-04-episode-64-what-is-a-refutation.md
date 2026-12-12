@@ -8,7 +8,7 @@ permalink: /episodes/64/
 
 # Episode 64: What is a "Refutation"?
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-64-What-is-a-Refutation-e244jc4) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-64-what-is-a-refutation/id1503194218?i=1000626669049&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-64-What-is-a-Refutation-e244jc4) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-64-what-is-a-refutation/id1503194218?i=1000626669049&uo=4) / [YouTube](https://www.youtube.com/watch?v=wFFMIbNojsM)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

@@ -8,7 +8,7 @@ permalink: /episodes/49/
 
 # Episode 49: AGI Alignment and Safety
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-49-AGI-Alignment-and-Safety-e1j81e8) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-49-agi-alignment-and-safety/id1503194218?i=1000574613275&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-49-AGI-Alignment-and-Safety-e1j81e8) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-49-agi-alignment-and-safety/id1503194218?i=1000574613275&uo=4) / [YouTube](https://www.youtube.com/watch?v=_D9LWpuDhlY)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

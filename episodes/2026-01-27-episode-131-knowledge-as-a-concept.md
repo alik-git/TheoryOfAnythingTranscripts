@@ -8,7 +8,7 @@ permalink: /episodes/131/
 
 # Episode 131: Knowledge as a Concept
 
-- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-131-Knowledge-as-a-Concept-e3db0f5) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-131-knowledge-as-a-concept/id1503194218?i=1000746847321&uo=4)
+- Links to this episode: [Spotify](https://podcasters.spotify.com/pod/show/four-strands/episodes/Episode-131-Knowledge-as-a-Concept-e3db0f5) / [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-131-knowledge-as-a-concept/id1503194218?i=1000746847321&uo=4) / [YouTube](https://www.youtube.com/watch?v=IoIwxeiPQj0)
 
 > Unofficial, reviewed transcript. It may still contain mistakes; check the podcast when wording matters.
 

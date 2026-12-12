@@ -8,7 +8,7 @@ permalink: /episodes/152/
 
 # Episode 152: "Subjectivism" and Probabilities (CR v Bayes, Pt 2)
 
-- Listen to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-152-subjectivism-and-probabilities-cr-v-bayes-pt-2/id1503194218?i=1000800990471)
+- Links to this episode: [Apple Podcasts](https://podcasts.apple.com/us/podcast/episode-152-subjectivism-and-probabilities-cr-v-bayes-pt-2/id1503194218?i=1000800990471) / [YouTube](https://www.youtube.com/watch?v=ECVqwHU7dag)
 
 ## Transcript
 
